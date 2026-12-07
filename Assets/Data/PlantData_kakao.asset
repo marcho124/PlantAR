@@ -1,0 +1,118 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f28bc1cdc22c954383d580a3e5a84c8, type: 3}
+  m_Name: PlantData_kakao
+  m_EditorClassIdentifier: 
+  id: kakao
+  vuforiaTargetName: kakao2
+  namaLokal: Kakao
+  namaIlmiah: Theobroma cacao L.
+  ringkasan: Kakao berasal dari hutan hujan tropis Amerika Selatan, tempat ia tumbuh
+    kecil di bawah naungan pohon-pohon besar. Karena itu bibit ditanam setelah pohon
+    penaung berfungsi.
+  kebutuhanTumbuh: "Bibit ditanam pada awal musim hujan, setelah penaung memberi
+    cahaya sekitar 30\u201350% dari cahaya langsung. Lubang tanam disiapkan sekitar
+    3 bulan sebelumnya."
+  faktaSDGs: 'SDG 15: menyiapkan penaung lebih dahulu meniru hutan asal kakao, sehingga
+    budidayanya berjalan selaras dengan ekosistem.'
+  daftarSDG: 020000000f000000
+  namaTahap:
+  - Bibit
+  - Tumbuh
+  - Dewasa
+  - Berbuah
+  detailTahap:
+  - ringkasan: Kakao berasal dari hutan hujan tropis Amerika Selatan, tempat ia tumbuh
+      kecil di bawah naungan pohon-pohon besar. Karena itu bibit ditanam setelah
+      pohon penaung berfungsi.
+    kebutuhanTumbuh: "Bibit ditanam pada awal musim hujan, setelah penaung memberi
+      cahaya sekitar 30\u201350% dari cahaya langsung. Lubang tanam disiapkan sekitar
+      3 bulan sebelumnya."
+    faktaSDGs: 'SDG 15: menyiapkan penaung lebih dahulu meniru hutan asal kakao,
+      sehingga budidayanya berjalan selaras dengan ekosistem.'
+    kuis:
+      pertanyaan: Berapa kisaran persentase cahaya langsung yang disediakan pohon
+        penaung saat menanam bibit kakao?
+      pilihan:
+      - "Sekitar 30\u201350% dari cahaya langsung"
+      - 100% cahaya langsung tanpa naungan
+      - Kurang dari 5% (gelap total)
+      - "Sekitar 80\u201395% cahaya langsung"
+      indeksJawabanBenar: 0
+      penjelasanSingkat: "Bibit kakao ditanam di awal musim hujan setelah pohon penaung
+        memberi ~30\u201350% cahaya langsung."
+  - ringkasan: "Pohon muda tumbuh cepat: pada umur 3 tahun tingginya sekitar 1,8\u20133
+      m. Cabang lateral (\u201Ckipas\u201D) terbentuk dan tajuk menjadi rimbun."
+    kebutuhanTumbuh: "Kakao tumbuh pada lintang sekitar 10\xB0LS\u201310\xB0LU dan
+      ketinggian 0\u2013600 mdpl. Pohon penaung seperti kelapa atau gamal (Gliricidia)
+      mengurangi sinar, menurunkan suhu maksimum dan penguapan, serta melindungi
+      tanaman dari angin kencang."
+    faktaSDGs: 'SDG 15: penaung berupa pohon lain membuat kebun kakao menyerupai
+      hutan, sehingga mendukung tutupan pohon dan keragaman tanaman.'
+    kuis:
+      pertanyaan: Apa fungsi pohon penaung seperti kelapa atau gamal (Gliricidia)
+        bagi pohon kakao muda?
+      pilihan:
+      - Menghentikan pembentukan cabang lateral (kipas)
+      - Mengurangi sinar, menurunkan suhu maksimum & penguapan, menahan angin, serta
+        menyerupai hutan
+      - Menghilangkan kebutuhan lubang tanam saat pembibitan
+      - "Membuat kakao tumbuh di lintang di atas 30\xB0"
+      indeksJawabanBenar: 1
+      penjelasanSingkat: Pohon penaung meniru habitat hutan asal kakao, menurunkan
+        suhu dan penguapan, serta melindungi dari angin kencang.
+  - ringkasan: "Pohon dewasa dapat mencapai sekitar 4,5\u20137 m pada umur 12 tahun.
+      Pemangkasan membentuk tajuk terbuka agar sinar matahari masuk, dan tunas air
+      (wiwilan) dibuang."
+    kebutuhanTumbuh: 'Jumlah penaung harus seimbang: terlalu sedikit membuat kakao
+      tidak sehat dan gulma tumbuh, terlalu banyak menambah masalah hama dan penyakit.
+      Pemangkasan, sanitasi, dan pemupukan sebaiknya dilakukan sekitar 3 bulan sebelum
+      musim berbunga.'
+    faktaSDGs: 'SDG 2: perawatan teratur menjaga produktivitas kebun rakyat sehingga
+      pendapatan petani lebih stabil. SDG 15: pengelolaan penaung menjaga keseimbangan
+      ekosistem kebun.'
+    kuis:
+      pertanyaan: Apa dampak jika jumlah pohon penaung pada kebun kakao dewasa terlalu
+        banyak dibanding terlalu sedikit?
+      pilihan:
+      - Terlalu banyak meningkatkan mutu fermentasi; terlalu sedikit membuat biji
+        cepat busuk
+      - Terlalu banyak menahan tinggi pohon di bawah 1 m; terlalu sedikit membuat
+        cabang patah
+      - Terlalu banyak menambah masalah hama & penyakit; terlalu sedikit membuat
+        kakao tidak sehat dan gulma tumbuh
+      - Keduanya tidak berdampak pada kesehatan tanaman maupun gulma
+      indeksJawabanBenar: 2
+      penjelasanSingkat: 'Naungan harus seimbang: terlalu sedikit melemahkan kakao
+        dan menumbuhkan gulma, terlalu banyak menambah hama dan penyakit.'
+  - ringkasan: "Bunga kecil dan buah (polong) muncul langsung dari batang dan cabang
+      tua. Kakao klonal mulai berbunga sekitar 15\u201324 bulan setelah tanam dan
+      hibrida sekitar 30 bulan. Produksi puncak dicapai pada umur 4\u20135 tahun
+      dan bisa bertahan 20 tahun atau lebih."
+    kebutuhanTumbuh: Kakao dapat berbunga dan berbuah sepanjang tahun sehingga panen
+      berlangsung berkala. Setelah dipanen, biji difermentasi dan dikeringkan; proses
+      fermentasi yang tidak sesuai standar menurunkan mutu biji.
+    faktaSDGs: 'SDG 2 dan 15: kakao menopang penghasilan petani kecil, dan penerapan
+      Good Agriculture Practices (Permentan 48/2014) mendorong pertanian berkelanjutan.'
+    kuis:
+      pertanyaan: Dari mana polong kakao muncul, kapan produksi puncak tercapai,
+        dan tahapan pascapanen apa yang menentukan mutu biji?
+      pilihan:
+      - Dari ujung daun muda; puncak tahun ke-1; cukup direndam air dingin
+      - Dari akar tunggang; puncak bulan ke-8; langsung digiling basah
+      - Dari tunas air (wiwilan); puncak tahun ke-15; dikukus tanpa pengeringan
+      - "Langsung dari batang dan cabang tua; puncak umur 4\u20135 tahun; fermentasi
+        sesuai standar dan pengeringan"
+      indeksJawabanBenar: 3
+      penjelasanSingkat: "Polong tumbuh langsung di batang/cabang tua; puncak produksi
+        pada umur 4\u20135 tahun, dan fermentasi sesuai standar menentukan mutu biji."
+  prefab: {fileID: 666658806813423285, guid: 85d66aca3b842994789b732fad25a937, type: 3}

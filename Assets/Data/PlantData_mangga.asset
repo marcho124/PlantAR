@@ -1,0 +1,119 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f28bc1cdc22c954383d580a3e5a84c8, type: 3}
+  m_Name: PlantData_mangga
+  m_EditorClassIdentifier: 
+  id: mangga
+  vuforiaTargetName: mangga2
+  namaLokal: Mangga
+  namaIlmiah: Mangifera indica L.
+  ringkasan: Mangga dapat ditanam dari biji, tetapi bibit hasil okulasi, sambung
+    pucuk, atau cangkok lebih cepat berbuah dan mewarisi sifat induk unggul.
+  kebutuhanTumbuh: Okulasi sebaiknya dilakukan di musim kemarau agar mata tempel
+    tidak membusuk, sedangkan cangkok lebih mudah berakar saat musim hujan. Batang
+    bawah berumur sekitar 6 bulan dianjurkan, dan bibit disiram serta disiangi dari
+    gulma.
+  faktaSDGs: 'SDG 2: bibit vegetatif dari varietas unggul menghasilkan buah yang
+    seragam dan berkualitas bagi petani.'
+  daftarSDG: 02000000
+  namaTahap:
+  - Bibit
+  - Tumbuh
+  - Dewasa
+  - Berbuah
+  detailTahap:
+  - ringkasan: Mangga dapat ditanam dari biji, tetapi bibit hasil okulasi, sambung
+      pucuk, atau cangkok lebih cepat berbuah dan mewarisi sifat induk unggul.
+    kebutuhanTumbuh: Okulasi sebaiknya dilakukan di musim kemarau agar mata tempel
+      tidak membusuk, sedangkan cangkok lebih mudah berakar saat musim hujan. Batang
+      bawah berumur sekitar 6 bulan dianjurkan, dan bibit disiram serta disiangi
+      dari gulma.
+    faktaSDGs: 'SDG 2: bibit vegetatif dari varietas unggul menghasilkan buah yang
+      seragam dan berkualitas bagi petani.'
+    kuis:
+      pertanyaan: Kapan waktu yang tepat untuk melakukan okulasi vs cangkok pada
+        pembibitan mangga?
+      pilihan:
+      - Okulasi di musim kemarau agar mata tempel tak busuk; cangkok di musim hujan
+        agar mudah berakar
+      - Okulasi dan cangkok sama-sama hanya dilakukan di puncak kemarau
+      - Okulasi di musim hujan; cangkok di tanah kering tanpa penyiraman
+      - Keduanya baru dilakukan setelah pohon berumur 10 tahun
+      indeksJawabanBenar: 0
+      penjelasanSingkat: Okulasi dilakukan di musim kemarau agar mata tempel tidak
+        busuk, sedangkan cangkok lebih mudah berakar saat musim hujan.
+  - ringkasan: "Bibit tumbuh menjadi pohon muda. Pembentukan tajuk dilakukan dengan
+      menyisakan 3\u20134 cabang utama yang tersebar rata di sekeliling batang, lalu
+      dipangkas pada tahun ketiga untuk membentuk cabang baru."
+    kebutuhanTumbuh: "Tanam pada awal musim hujan di tempat bersinar matahari penuh,
+      pada ketinggian sekitar 0\u2013500 mdpl, dengan tanah subur dan drainase baik.
+      Jarak tanam lebar, sekitar 12\u201314 m, karena pohonnya akan besar."
+    faktaSDGs: 'SDG 2: kultivar mangga tertentu, seperti Mangga Malam di Gunungkidul,
+      mampu tumbuh dan berbuah di lahan marginal sehingga lahan kurang subur tetap
+      menjadi sumber pangan.'
+    kuis:
+      pertanyaan: "Mengapa jarak tanam pohon mangga dibuat cukup lebar sekitar 12\u201314
+        m?"
+      pilihan:
+      - Karena akarnya tidak tahan terkena rumput sekitar
+      - Karena pohon mangga akan tumbuh besar dengan tajuk cabang yang lebar
+      - Agar setiap lubang tanam bisa diisi 4 bibit sekaligus
+      - Agar tinggi pohon tetap di bawah 1 meter
+      indeksJawabanBenar: 1
+      penjelasanSingkat: "Jarak tanam ~12\u201314 m disiapkan karena pohon mangga
+        tumbuh besar dan membentuk 3\u20134 cabang utama yang tersebar rata."
+  - ringkasan: Pohon dewasa berdaun lanset hijau mengilap dengan bunga kecil yang
+      tersusun dalam malai panjang.
+    kebutuhanTumbuh: "Mangga membutuhkan musim kering sekitar 3 bulan sebelum dan
+      saat berbunga; kemarau tegas 5\u20136 bulan justru mendukung pembungaan. Pohon
+      sering berbuah lebat bergantian dengan tahun yang sepi (alternan)."
+    faktaSDGs: "SDG 2: produksi naik seiring umur, dari sekitar 50\u2013100 buah
+      per tahun pada pohon muda menjadi sekitar 300\u2013500 buah pada umur 10 tahun
+      dan sekitar 1.000 buah pada umur 15 tahun, sehingga menjadi sumber pangan dan
+      pendapatan jangka panjang."
+    kuis:
+      pertanyaan: Apa syarat musim kering menjelang pembungaan mangga dan bagaimana
+        kenaikan produksinya hingga umur 15 tahun?
+      pilihan:
+      - Hujan deras 6 bulan sebelum berbunga; hasil tetap 50 buah
+      - Lahan tergenang air; hasil turun setelah umur 5 tahun
+      - "Musim kering ~3 bulan (kemarau 5\u20136 bulan mendukung); naik dari 50\u2013100
+        menjadi ~1.000 buah/tahun di umur 15 tahun"
+      - Suhu dingin di atas 2.000 mdpl; berbuah hanya sekali
+      indeksJawabanBenar: 2
+      penjelasanSingkat: "Mangga butuh musim kering ~3 bulan untuk pembungaan; hasil
+        naik dari 50\u2013100 buah (muda) menjadi ~300\u2013500 (10 th) dan ~1.000
+        buah (15 th)."
+  - ringkasan: "Pohon okulasi atau cangkok umumnya mulai berbuah sekitar 3\u20136
+      tahun setelah tanam (Dinas Pertanian DIY menyebut cangkok sekitar 4 tahun dan
+      okulasi sekitar 5\u20136 tahun, sumber lain 2\u20135 tahun), tergantung varietas
+      dan perawatan. Setelah buah terbentuk, buah matang dalam sekitar 3\u20135 bulan."
+    kebutuhanTumbuh: Bentuk, ukuran, warna kulit, dan rasa buah berbeda-beda menurut
+      varietas. Daging buah umumnya kuning hingga jingga dengan satu biji besar.
+      Produksi puncak sekitar umur 20 tahun, dengan sekitar 2.000 buah per pohon.
+    faktaSDGs: 'SDG 2: mangga adalah buah tropis yang bergizi dan bernilai ekonomi,
+      dan pohon yang dirawat baik dapat menghasilkan buah selama puluhan tahun bagi
+      petani.'
+    kuis:
+      pertanyaan: Pada umur berapa pohon mangga okulasi/cangkok mulai berbuah, berapa
+        lama buah matang, dan berapa produksi puncaknya?
+      pilihan:
+      - 6 bulan; matang 2 minggu; puncak 100 buah/pohon
+      - 1 tahun; matang 1 bulan; puncak 400 buah pada umur 5 tahun
+      - "10\u201312 tahun; matang 9 bulan; puncak 500 buah pada umur 30 tahun"
+      - "Sekitar 3\u20136 tahun (sumber lain 2\u20135 th); matang ~3\u20135 bulan;
+        puncak ~2.000 buah/pohon sekitar umur 20 tahun"
+      indeksJawabanBenar: 3
+      penjelasanSingkat: "Umumnya berbuah ~3\u20136 tahun setelah tanam, buah matang
+        ~3\u20135 bulan, dan produksi puncak mencapai ~2.000 buah/pohon sekitar umur
+        20 tahun."
+  prefab: {fileID: 8571006274183270193, guid: fe7f182cc0adbd144bea3890daccb3c0, type: 3}

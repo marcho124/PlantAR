@@ -1,0 +1,116 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f28bc1cdc22c954383d580a3e5a84c8, type: 3}
+  m_Name: PlantData_pisang
+  m_EditorClassIdentifier: 
+  id: pisang
+  vuforiaTargetName: pisang2
+  namaLokal: Pisang
+  namaIlmiah: Musa spp.
+  ringkasan: Pisang diperbanyak dari anakan, potongan bonggol (corm), atau kultur
+    jaringan. Bonggol yang dipotong ditumbuhkan terlebih dahulu di kantong plastik.
+  kebutuhanTumbuh: "Media bibit berupa campuran tanah, pasir, dan pupuk kandang (1:1:1),
+    dan bibit berumur sekitar 2\u20133 bulan siap ditanam. Anakan yang baik bertunas
+    setinggi sekitar 100\u2013150 cm dengan bonggol berdiameter sekitar 15\u201320
+    cm, dari pohon unggul yang sehat."
+  faktaSDGs: 'SDG 2: bonggol dan anakan dari rumpun sehat memudahkan petani memperbanyak
+    pisang sendiri dengan biaya rendah.'
+  daftarSDG: 02000000
+  namaTahap:
+  - Bibit
+  - Tumbuh
+  - Dewasa
+  - Berbuah
+  detailTahap:
+  - ringkasan: Pisang diperbanyak dari anakan, potongan bonggol (corm), atau kultur
+      jaringan. Bonggol yang dipotong ditumbuhkan terlebih dahulu di kantong plastik.
+    kebutuhanTumbuh: "Media bibit berupa campuran tanah, pasir, dan pupuk kandang
+      (1:1:1), dan bibit berumur sekitar 2\u20133 bulan siap ditanam. Anakan yang
+      baik bertunas setinggi sekitar 100\u2013150 cm dengan bonggol berdiameter sekitar
+      15\u201320 cm, dari pohon unggul yang sehat."
+    faktaSDGs: 'SDG 2: bonggol dan anakan dari rumpun sehat memudahkan petani memperbanyak
+      pisang sendiri dengan biaya rendah.'
+    kuis:
+      pertanyaan: Selain anakan dan kultur jaringan, bahan tanam apa yang bisa dipakai
+        petani untuk memperbanyak bibit pisang?
+      pilihan:
+      - Potongan bonggol (corm)
+      - Biji dari buah pisang komersial
+      - Stek pelepah daun kering
+      - Okulasi batang semu dengan durian
+      indeksJawabanBenar: 0
+      penjelasanSingkat: Pisang dapat diperbanyak secara hemat biaya dari anakan,
+        potongan bonggol (corm), atau kultur jaringan.
+  - ringkasan: Pisang tumbuh dari bonggol di bawah tanah, dan rumpun cepat memadat
+      karena terus muncul anakan. Batang yang tampak sebenarnya tersusun dari pelepah
+      daun.
+    kebutuhanTumbuh: "Pisang butuh hujan merata sekitar 1.500\u20132.500 mm per tahun
+      dan suhu 15\u201335\xB0C (optimum sekitar 27\xB0C). Satu rumpun dibatasi 2\u20133
+      pohon; anakan dijarangkan dan dipilih anakan pedang, dimulai setelah induknya
+      berumur sekitar 4\u20136 bulan."
+    faktaSDGs: 'SDG 2: pengaturan jumlah anakan menjaga tiap pohon cukup hara sehingga
+      tandan lebih besar dan berkualitas.'
+    kuis:
+      pertanyaan: "Mengapa dalam satu rumpun pisang perlu dibatasi 2\u20133 pohon
+        melalui penjarangan anakan?"
+      pilihan:
+      - Agar batang sejati tidak pernah mengeluarkan jantung pisang
+      - Agar tiap pohon mendapat hara yang cukup sehingga tandan lebih besar dan
+        berkualitas
+      - Agar curah hujan turun di bawah 500 mm/tahun
+      - Agar batang semu berubah menjadi kayu keras
+      indeksJawabanBenar: 1
+      penjelasanSingkat: "Pembatasan 2\u20133 pohon per rumpun dan pemilihan anakan
+        pedang menjaga kecukupan hara untuk tandan buah."
+  - ringkasan: "Sekitar 10\u201315 bulan setelah tanaman baru muncul, batang sejati
+      naik melalui pusat batang semu dan keluar sebagai bunga (jantung) yang kelak
+      menjadi tandan."
+    kebutuhanTumbuh: "Pemupukan dilakukan berkala (misalnya pada umur 4, 8, dan 12
+      bulan), daun kering dibuang, dan lahan miring perlu diteras. Jantung dipotong
+      saat tandan sudah berbuah maksimal (sekitar 5\u20137 sisir)."
+    faktaSDGs: 'SDG 2: teknik budidaya yang baik, seperti pemupukan, penjarangan
+      anakan, dan pemotongan jantung, meningkatkan mutu dan hasil sehingga pasokan
+      pangan lebih terjamin.'
+    kuis:
+      pertanyaan: "Setelah jantung pisang keluar pada umur ~10\u201315 bulan, kapan
+        pemotongan jantung sebaiknya dilakukan?"
+      pilihan:
+      - Langsung dipotong sebelum satu sisir pun terbentuk
+      - Dibiarkan menempel hingga tanaman mati agar manis
+      - "Saat tandan sudah berbuah maksimal (sekitar 5\u20137 sisir)"
+      - Hanya dipotong pada bulan ke-4 sebelum berbunga
+      indeksJawabanBenar: 2
+      penjelasanSingkat: "Pemotongan jantung saat tandan sudah berbuah maksimal (~5\u20137
+        sisir) meningkatkan mutu dan hasil buah."
+  - ringkasan: Jantung berkembang menjadi tandan berisi sisir-sisir buah yang hijau
+      lalu menguning. Buah dapat dipanen sekitar 80 hari setelah jantung keluar pada
+      bulan panas dan sekitar 120 hari pada bulan basah.
+    kebutuhanTumbuh: Tandan dibungkus (brongsong) untuk melindungi buah. Panen saat
+      buah menunjukkan tanda matang dengan memotong seluruh tandan memakai pisau
+      tajam, lalu biarkan buah matang pada suhu ruang.
+    faktaSDGs: 'SDG 2: pisang adalah salah satu tanaman buah unggulan Indonesia dengan
+      volume produksi dan luas panen yang besar, dan bonggol bekas panen dapat dimanfaatkan
+      untuk bibit maupun pupuk organik cair.'
+    kuis:
+      pertanyaan: Berapa lama panen pisang sejak jantung keluar pada bulan panas
+        vs bulan basah, dan apa manfaat bonggol bekas panen (SDG 2)?
+      pilihan:
+      - 30 hari (panas) vs 45 hari (basah); bonggol dibakar habis
+      - 60 hari (panas) vs 180 hari (basah); bonggol dibuang
+      - 120 hari (panas) vs 80 hari (basah); hanya untuk penahan banjir
+      - Sekitar 80 hari (bulan panas) vs ~120 hari (bulan basah); bonggol dapat dimanfaatkan
+        untuk bibit maupun pupuk organik cair
+      indeksJawabanBenar: 3
+      penjelasanSingkat: Pisang dipanen ~80 hari setelah jantung keluar pada bulan
+        panas dan ~120 hari pada bulan basah; bonggolnya berguna sebagai bibit atau
+        pupuk organik cair.
+  prefab: {fileID: 4745146855152079461, guid: cd9aca58ed214c84e9172b03d8fabe65, type: 3}

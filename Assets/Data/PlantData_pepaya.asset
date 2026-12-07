@@ -1,0 +1,113 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f28bc1cdc22c954383d580a3e5a84c8, type: 3}
+  m_Name: PlantData_pepaya
+  m_EditorClassIdentifier: 
+  id: pepaya
+  vuforiaTargetName: pepaya2
+  namaLokal: Pepaya
+  namaIlmiah: Carica papaya L.
+  ringkasan: "Pepaya diperbanyak dari biji yang diambil dari buah tua atau masak
+    mengkal. Biji berkecambah sekitar 12\u201314 hari setelah disemai."
+  kebutuhanTumbuh: "Biji disemai sedalam \xBD cm di kantong plastik berisi tanah
+    dan pupuk kandang (1:1) dan disiram setiap hari. Bibit berumur 40\u201350 hari
+    dengan tinggi sekitar 15\u201325 cm sudah siap dipindah ke kebun."
+  faktaSDGs: 'SDG 2: pepaya mudah dibibitkan dari biji sehingga cocok ditanam untuk
+    menambah pangan bergizi keluarga.'
+  daftarSDG: 02000000
+  namaTahap:
+  - Bibit
+  - Tumbuh
+  - Dewasa
+  - Berbuah
+  detailTahap:
+  - ringkasan: "Pepaya diperbanyak dari biji yang diambil dari buah tua atau masak
+      mengkal. Biji berkecambah sekitar 12\u201314 hari setelah disemai."
+    kebutuhanTumbuh: "Biji disemai sedalam \xBD cm di kantong plastik berisi tanah
+      dan pupuk kandang (1:1) dan disiram setiap hari. Bibit berumur 40\u201350 hari
+      dengan tinggi sekitar 15\u201325 cm sudah siap dipindah ke kebun."
+    faktaSDGs: 'SDG 2: pepaya mudah dibibitkan dari biji sehingga cocok ditanam untuk
+      menambah pangan bergizi keluarga.'
+    kuis:
+      pertanyaan: Berapa lama biji pepaya berkecambah setelah disemai dan kapan bibit
+        siap dipindah ke kebun?
+      pilihan:
+      - "Berkecambah ~12\u201314 hari; siap pindah umur 40\u201350 hari (tinggi ~15\u201325
+        cm)"
+      - "Berkecambah 1\u20132 hari; siap pindah umur 7 hari (tinggi 5 cm)"
+      - Berkecambah 60 hari; siap pindah umur 6 bulan (tinggi 1 m)
+      - Berkecambah 30 hari; siap pindah umur 1 tahun (tinggi 2 m)
+      indeksJawabanBenar: 0
+      penjelasanSingkat: "Biji pepaya berkecambah ~12\u201314 hari dan bibit siap
+        pindah tanam pada umur 40\u201350 hari (tinggi ~15\u201325 cm)."
+  - ringkasan: Batang tumbuh tegak dan daun-daun besar muncul di bagian atas. Akar
+      pepaya dangkal dan sangat peka terhadap genangan air.
+    kebutuhanTumbuh: "Pepaya butuh cahaya matahari penuh, suhu optimal sekitar 22\u201326\xB0C,
+      hujan sekitar 1.500\u20132.000 mm per tahun, serta tanah kaya bahan organik
+      ber-pH 6,5\u20137 dan drainase baik. Tanam di atas bedengan; siram bibit baru
+      tanam sekitar 1\u20132 liter per hari."
+    faktaSDGs: 'SDG 2: pepaya tumbuh dari dataran rendah sampai sekitar 1.000 mdpl
+      dan tergolong cepat menghasilkan, sehingga mudah dibudidayakan di banyak wilayah.'
+    kuis:
+      pertanyaan: Mengapa pepaya harus ditanam di atas bedengan dengan drainase baik?
+      pilihan:
+      - Karena pepaya tidak membutuhkan air sedikit pun
+      - Karena akar pepaya dangkal dan sangat peka terhadap genangan air
+      - "Karena pepaya hanya hidup di suhu di bawah 15\xB0C"
+      - Karena bijinya tidak dapat berkecambah di kantong plastik
+      indeksJawabanBenar: 1
+      penjelasanSingkat: Akar pepaya dangkal dan sangat peka terhadap genangan air
+        sehingga memerlukan drainase baik dan bedengan.
+  - ringkasan: 'Pepaya memiliki tiga jenis bunga: jantan, betina, dan sempurna (hermafrodit).
+      Saat tanaman berbunga, dilakukan seleksi dan satu tanaman sempurna dipertahankan
+      di setiap lubang tanam.'
+    kebutuhanTumbuh: "Tanaman muda hingga dewasa disiram sekitar 10\u201320 liter
+      per hari, dan pupuk organik diberikan setiap 6 bulan. Penyiangan dilakukan
+      hati-hati agar akar dangkalnya tidak rusak, dan mulsa jerami menjaga kelembapan
+      serta menekan gulma."
+    faktaSDGs: 'SDG 2: tanaman sempurna menjamin penyerbukan dan pembentukan buah,
+      sehingga hasil pangan lebih pasti.'
+    kuis:
+      pertanyaan: Dari tiga jenis bunga pepaya (jantan, betina, sempurna/hermafrodit),
+        jenis mana yang dipertahankan di setiap lubang tanam?
+      pilihan:
+      - Hanya tanaman berbunga jantan agar buahnya manis
+      - Semua bunga dicabut agar muncul cabang baru
+      - Satu tanaman sempurna (hermafrodit) untuk menjamin penyerbukan dan pembentukan
+        buah
+      - Minimal lima tanaman betina dalam satu lubang tanam
+      indeksJawabanBenar: 2
+      penjelasanSingkat: Seleksi saat berbunga mempertahankan satu tanaman sempurna
+        (hermafrodit) di tiap lubang tanam agar buah terbentuk pasti.
+  - ringkasan: 'Pepaya tergolong cepat menghasilkan. Kematangan buah dibagi lima
+      tahap: muda, tua (kulit masih hijau), mengkal (kulit mulai menguning, terutama
+      di ujung), masak (kuning atau kuning kemerahan), hingga terlalu masak.'
+    kebutuhanTumbuh: "Tanaman yang sedang berbuah disiram sekitar 20\u201330 liter
+      per hari dan kelembapan tanah dijaga agar bunga tidak berguguran. Hindari melukai
+      kulit buah saat panen; untuk pasar lokal buah biasanya dipetik saat mengkal."
+    faktaSDGs: 'SDG 2: buah pepaya kaya karotin (pro-vitamin A), vitamin C, kalsium,
+      dan serat. Getahnya menghasilkan papain, dan buah sortiran dapat diolah menjadi
+      manisan atau selai sehingga menambah nilai bagi petani.'
+    kuis:
+      pertanyaan: Kapan pepaya dipetik untuk pasar lokal, berapa siraman hariannya
+        saat berbuah, dan apa nilai tambah olahan non-buah segarnya (SDG 2)?
+      pilihan:
+      - "Saat terlalu masak; siram 1\u20132 liter/hari; batang untuk kayu bakar"
+      - Saat kulit hijau muda; tanpa disiram; biji untuk pakan ikan
+      - Saat jatuh dari pohon; siram 50 liter/hari; daun untuk bahan karet
+      - "Saat mengkal (ujung menguning); siram ~20\u201330 liter/hari; getahnya hasilkan
+        papain dan sortiran jadi manisan/selai"
+      indeksJawabanBenar: 3
+      penjelasanSingkat: "Untuk pasar lokal dipetik saat mengkal dan disiram ~20\u201330
+        liter/hari; getah menghasilkan papain dan buah sortiran dapat diolah jadi
+        manisan/selai."
+  prefab: {fileID: 2985267225256073424, guid: aee9cc52216ef974a9e40f2463895119, type: 3}

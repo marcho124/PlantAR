@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f28bc1cdc22c954383d580a3e5a84c8, type: 3}
+  m_Name: PlantData_kopi
+  m_EditorClassIdentifier: 
+  id: kopi
+  vuforiaTargetName: kopi2
+  namaLokal: Kopi
+  namaIlmiah: Coffea arabica (arabika) dan Coffea canephora (robusta)
+  ringkasan: "Biji kopi berkecambah sekitar 4\u20138 minggu di dataran tinggi yang
+    sejuk, dan lebih cepat (sekitar 3\u20134 minggu) di dataran rendah. Bibit lalu
+    dipindah ke polybag dan dirawat sebelum ditanam."
+  kebutuhanTumbuh: "Arabika baik pada pH tanah sekitar 5\u20136,5 dan robusta sekitar
+    4,5\u20136,5. Bahan tanam unggul yang sesuai agroekosistem penting, karena bibit
+    asal-asalan menjadi salah satu penyebab rendahnya produktivitas."
+  faktaSDGs: 'SDG 2: sekitar 96% areal kopi Indonesia dikelola petani rakyat, sehingga
+    bahan tanam unggul langsung berdampak pada penghasilan keluarga petani.'
+  daftarSDG: 020000000f000000
+  namaTahap:
+  - Bibit
+  - Tumbuh
+  - Dewasa
+  - Berbuah
+  detailTahap:
+  - ringkasan: "Biji kopi berkecambah sekitar 4\u20138 minggu di dataran tinggi yang
+      sejuk, dan lebih cepat (sekitar 3\u20134 minggu) di dataran rendah. Bibit lalu
+      dipindah ke polybag dan dirawat sebelum ditanam."
+    kebutuhanTumbuh: "Arabika baik pada pH tanah sekitar 5\u20136,5 dan robusta sekitar
+      4,5\u20136,5. Bahan tanam unggul yang sesuai agroekosistem penting, karena
+      bibit asal-asalan menjadi salah satu penyebab rendahnya produktivitas."
+    faktaSDGs: 'SDG 2: sekitar 96% areal kopi Indonesia dikelola petani rakyat, sehingga
+      bahan tanam unggul langsung berdampak pada penghasilan keluarga petani.'
+    kuis:
+      pertanyaan: Berapa persen areal kopi Indonesia yang dikelola oleh petani rakyat
+        sehingga bibit unggul sangat berdampak pada SDG 2?
+      pilihan:
+      - Sekitar 96%
+      - Sekitar 25%
+      - Sekitar 50%
+      - Sekitar 15%
+      indeksJawabanBenar: 0
+      penjelasanSingkat: Sekitar 96% areal kopi Indonesia dikelola oleh petani rakyat.
+  - ringkasan: Tanaman muda membentuk batang tegak dan cabang mendatar. Kopi asalnya
+      hidup di bawah naungan pohon-pohon besar, sehingga tanaman muda memerlukan
+      pohon penaung.
+    kebutuhanTumbuh: "Arabika tumbuh baik pada ketinggian sekitar 1.000\u20132.000
+      mdpl (suhu rata-rata 15\u201325\xB0C), sedangkan robusta di tempat yang lebih
+      rendah (pedoman Kementan menyebut sekitar 300\u2013900 mdpl). Keduanya butuh
+      hujan sekitar 1.250\u20132.500 mm per tahun."
+    faktaSDGs: 'SDG 15: kopi di bawah pohon penaung (agroforestri) menjaga tutupan
+      pohon di lahan. Di Sumberjaya, Lampung, kebun kopi monokultur cenderung beralih
+      menjadi kebun campuran dengan pohon penaung.'
+    kuis:
+      pertanyaan: Bagaimana perbedaan ketinggian tumbuh ideal antara kopi arabika
+        dan kopi robusta?
+      pilihan:
+      - "Arabika 0\u2013300 mdpl; robusta di atas 2.000 mdpl"
+      - "Arabika ~1.000\u20132.000 mdpl (15\u201325\xB0C); robusta lebih rendah ~300\u2013900
+        mdpl"
+      - Keduanya hanya tumbuh di bawah 200 mdpl
+      - "Arabika 500\u2013700 mdpl; robusta 1.500\u20132.500 mdpl"
+      indeksJawabanBenar: 1
+      penjelasanSingkat: "Arabika baik di dataran tinggi ~1.000\u20132.000 mdpl (15\u201325\xB0C),
+        sedangkan robusta di ketinggian ~300\u2013900 mdpl."
+  - ringkasan: Pohon dewasa membentuk tajuk dengan cabang lentur dan daun hijau mengilap.
+      Kopi mulai berbunga sekitar umur 2 tahun, dengan bunga putih harum yang hanya
+      bertahan beberapa hari.
+    kebutuhanTumbuh: Produktivitas dijaga dengan pemangkasan, pemupukan tepat waktu
+      dan dosis sesuai jenis pupuk, umur, serta kondisi tanah, dan pengelolaan naungan.
+    faktaSDGs: 'SDG 2: karena sebagian besar kopi dikelola petani rakyat, perawatan
+      kebun yang baik berdampak langsung pada pendapatan petani.'
+    kuis:
+      pertanyaan: Pada umur berapa kopi mulai berbunga, dan langkah apa yang menjaga
+        produktivitas kebun dewasa?
+      pilihan:
+      - Umur 6 bulan; menebang seluruh pohon penaung
+      - Umur 8 tahun; menanam ulang tiap musim panen
+      - Sekitar umur 2 tahun; pemangkasan, pemupukan tepat waktu/dosis, dan pengelolaan
+        naungan
+      - Umur 5 tahun; memetik bunga putih sebelum mekar
+      indeksJawabanBenar: 2
+      penjelasanSingkat: Kopi mulai berbunga sekitar umur 2 tahun; produktivitas
+        dijaga lewat pemangkasan, pemupukan tepat, dan naungan.
+  - ringkasan: "Buah kopi (ceri) berwarna hijau saat muda dan merah saat matang;
+      setiap buah umumnya berisi dua biji. Arabika matang sekitar 6\u20138 bulan
+      setelah berbunga, robusta sekitar 9\u201311 bulan."
+    kebutuhanTumbuh: Petik buah merah yang sudah matang. Buah hijau belum siap, dan
+      buah yang terlalu matang menurunkan mutu. Sortasi memisahkan buah mentah, setengah
+      matang, dan matang.
+    faktaSDGs: 'SDG 2 dan 15: kopi menjadi sumber penghasilan petani di banyak provinsi,
+      dengan produksi nasional sekitar 774,6 ribu ton pada 2021 (data BPS). Praktik
+      yang berkelanjutan, seperti naungan dan budidaya yang baik, menjaga lahan tetap
+      sehat.'
+    kuis:
+      pertanyaan: Berapa lama pematangan ceri arabika vs robusta setelah berbunga,
+        serta berapa produksi kopi nasional 2021 (BPS)?
+      pilihan:
+      - "Arabika 2\u20133 bulan, robusta 4\u20135 bulan; ~150 ribu ton"
+      - "Arabika 12\u201314 bulan, robusta 6\u20137 bulan; ~320 ribu ton"
+      - Sama-sama 5 bulan; ~500 ribu ton
+      - "Arabika ~6\u20138 bulan, robusta ~9\u201311 bulan; ~774,6 ribu ton"
+      indeksJawabanBenar: 3
+      penjelasanSingkat: "Ceri arabika matang ~6\u20138 bulan dan robusta ~9\u201311
+        bulan setelah berbunga, dengan produksi nasional 2021 sekitar 774,6 ribu
+        ton (BPS)."
+  prefab: {fileID: 3809255594899075207, guid: 1a1e91179dc445f4bbc44952ab4c4cc5, type: 3}

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="bambu2" size="0.100000 0.100000" />
+    <ImageTarget name="naga" size="0.100000 0.100000" />
+    <ImageTarget name="durian2" size="0.100000 0.100000" />
+    <ImageTarget name="kakao2" size="0.100000 0.100000" />
+    <ImageTarget name="mangga2" size="0.100000 0.100000" />
+    <ImageTarget name="kopi2" size="0.100000 0.100000" />
+    <ImageTarget name="pepaya2" size="0.100000 0.100000" />
+    <ImageTarget name="pisang2" size="0.100000 0.100000" />
+    <ImageTarget name="sawit2" size="0.100000 0.100000" />
+    <ImageTarget name="cabai22" size="0.100000 0.100000" />
+  </Tracking>
+</QCARConfig>

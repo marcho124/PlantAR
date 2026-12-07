@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f28bc1cdc22c954383d580a3e5a84c8, type: 3}
+  m_Name: PlantData_sawit
+  m_EditorClassIdentifier: 
+  id: sawit
+  vuforiaTargetName: sawit2
+  namaLokal: Kelapa Sawit
+  namaIlmiah: Elaeis guineensis Jacq.
+  ringkasan: "Sawit diperbanyak dari kecambah yang dirawat di pembibitan awal (pre-nursery),
+    lalu dipindah ke pembibitan utama saat berumur sekitar 3\u20134 bulan. Bibit
+    yang sehat dan seragam menentukan hasil kebun di masa depan."
+  kebutuhanTumbuh: Bibit memerlukan unsur hara yang cukup, termasuk lewat pemupukan,
+    agar kuat saat dipindah ke lapangan. Gunakan bibit bersertifikat dari sumber
+    terpercaya, karena bibit asal-asalan berisiko berproduktivitas rendah atau abnormal.
+  faktaSDGs: 'SDG 12: memilih bibit bersertifikat adalah langkah pertama produksi
+    yang bertanggung jawab. Produktivitas lahan yang tinggi dinilai penting untuk
+    memutus kaitan sawit dengan perluasan lahan dan deforestasi.'
+  daftarSDG: 0c0000000f000000
+  namaTahap:
+  - Bibit
+  - Tumbuh
+  - Dewasa
+  - Berbuah
+  detailTahap:
+  - ringkasan: "Sawit diperbanyak dari kecambah yang dirawat di pembibitan awal (pre-nursery),
+      lalu dipindah ke pembibitan utama saat berumur sekitar 3\u20134 bulan. Bibit
+      yang sehat dan seragam menentukan hasil kebun di masa depan."
+    kebutuhanTumbuh: Bibit memerlukan unsur hara yang cukup, termasuk lewat pemupukan,
+      agar kuat saat dipindah ke lapangan. Gunakan bibit bersertifikat dari sumber
+      terpercaya, karena bibit asal-asalan berisiko berproduktivitas rendah atau
+      abnormal.
+    faktaSDGs: 'SDG 12: memilih bibit bersertifikat adalah langkah pertama produksi
+      yang bertanggung jawab. Produktivitas lahan yang tinggi dinilai penting untuk
+      memutus kaitan sawit dengan perluasan lahan dan deforestasi.'
+    kuis:
+      pertanyaan: Pada umur berapa bibit kelapa sawit dipindahkan dari pembibitan
+        awal (pre-nursery) ke pembibitan utama?
+      pilihan:
+      - "Sekitar 1\u20132 minggu"
+      - "Sekitar 3\u20134 bulan"
+      - "Sekitar 1\u20132 tahun"
+      - "Sekitar 3\u20134 tahun"
+      indeksJawabanBenar: 1
+      penjelasanSingkat: "Kecambah dirawat di pre-nursery lalu dipindah ke pembibitan
+        utama saat berumur sekitar 3\u20134 bulan."
+  - ringkasan: "Sejak ditanam hingga sekitar 3\u20134 tahun, sawit berada pada fase
+      Tanaman Belum Menghasilkan (TBM). Pada masa ini tanaman membangun pertumbuhan
+      vegetatif dan sistem perakaran yang kuat."
+    kebutuhanTumbuh: Sawit membutuhkan penyinaran matahari yang cukup dan hujan memadai,
+      serta tumbuh pada tanah seperti Podzolik, Latosol, Aluvial, atau gambut saprik.
+      Gulma di sekitar piringan disiangi, dan titik tumbuh tanaman muda dijaga dari
+      kumbang tanduk (Oryctes rhinoceros), misalnya dengan perangkap feromon.
+    faktaSDGs: 'SDG 15: kebun yang dirawat baik pada lahan yang sesuai dapat berproduktif
+      tanpa terus membuka hutan baru. Pengendalian hama yang tepat menjaga tanaman
+      muda tetap sehat.'
+    kuis:
+      pertanyaan: Hama apa yang sering menyerang titik tumbuh kelapa sawit muda pada
+        fase Tanaman Belum Menghasilkan (TBM)?
+      pilihan:
+      - Kumbang tanduk (Oryctes rhinoceros)
+      - Ulat grayak daun
+      - Wereng batang cokelat
+      - Lalat buah
+      indeksJawabanBenar: 0
+      penjelasanSingkat: Titik tumbuh sawit muda dijaga dari kumbang tanduk (Oryctes
+        rhinoceros), misalnya dengan perangkap feromon.
+  - ringkasan: Setelah melewati masa TBM, sawit menjadi tanaman menghasilkan (TM)
+      dengan batang yang menjulang dan tajuk pelepah yang lebat. Umur produktifnya
+      panjang, sehingga pengelolaan yang baik terasa dampaknya bertahun-tahun.
+    kebutuhanTumbuh: "Pemupukan disesuaikan dengan hasil analisis daun dan tanah.
+      Sawit dilaporkan dapat tumbuh pada kisaran suhu sekitar 8\u201338\xB0C dan
+      baik hingga ketinggian sekitar 500 mdpl, tetapi cahaya dan air tetap menentukan
+      hasil."
+    faktaSDGs: 'SDG 12: pemupukan berdasarkan analisis, bukan kira-kira, menghemat
+      input dan menjaga tanah. Sertifikasi ISPO, yang diwajibkan bagi perkebunan
+      sawit di Indonesia sejak 2011, mendorong praktik yang lebih berkelanjutan.'
+    kuis:
+      pertanyaan: Mengapa pemupukan sawit dewasa sebaiknya didasarkan pada hasil
+        analisis daun dan tanah (SDG 12)?
+      pilihan:
+      - Agar buah berubah warna lebih cepat sebelum matang
+      - Agar tidak perlu menyiangi gulma di sekitar piringan
+      - Agar pemupukan hemat input dan tetap menjaga kualitas tanah
+      - Agar sawit bisa tumbuh di atas ketinggian 2.000 mdpl
+      indeksJawabanBenar: 2
+      penjelasanSingkat: Pemupukan berdasarkan analisis menghemat input dan menjaga
+        kondisi tanah, sejalan dengan praktik berkelanjutan.
+  - ringkasan: "Sawit berbuah dalam tandan besar berisi banyak buah kecil yang berwarna
+      merah-oranye saat matang, mulai layak panen setelah masa TBM sekitar 3\u20134
+      tahun. Tandan ini menjadi bahan baku minyak sawit."
+    kebutuhanTumbuh: 'Agar produksi tandan tetap stabil, kebun terus dirawat: pemupukan
+      sesuai analisis daun dan tanah, penyiangan, dan pengendalian hama. Perawatan
+      yang baik pada fase TBM akan menentukan seberapa baik tanaman memasuki fase
+      produktif.'
+    faktaSDGs: 'SDG 12 dan 15: sawit menyumbang sekitar 40% produksi minyak nabati
+      dunia, dan Indonesia sekitar 23% (data 2019/20). Karena perluasan perkebunan
+      dapat menekan hutan dan keanekaragaman hayati, dampaknya sangat bergantung
+      pada cara produksinya: bersertifikat, hemat lahan, dan tidak mengonversi ekosistem
+      alami.'
+    kuis:
+      pertanyaan: Berdasarkan data 2019/20, berapa porsi Indonesia dalam produksi
+        minyak nabati dunia dan syaratnya agar sejalan dengan SDG 12 & 15?
+      pilihan:
+      - Sekitar 10% dunia; cukup memakai bibit tanpa sertifikasi
+      - Sekitar 40% dunia; boleh membuka hutan baru selama produktif
+      - Sekitar 65% dunia; seluruh kebun harus di gambut dalam
+      - Sekitar 23% dunia; harus bersertifikat, hemat lahan, dan tidak mengonversi
+        ekosistem alami
+      indeksJawabanBenar: 3
+      penjelasanSingkat: Sawit menyumbang ~40% minyak nabati dunia dan Indonesia
+        ~23%, sehingga harus dikelola bersertifikat, hemat lahan, dan tanpa konversi
+        ekosistem alami.
+  prefab: {fileID: 71152119566413681, guid: 328c038c654295a40b30e4c18ffdad59, type: 3}

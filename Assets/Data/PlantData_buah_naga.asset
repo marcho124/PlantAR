@@ -1,0 +1,114 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f28bc1cdc22c954383d580a3e5a84c8, type: 3}
+  m_Name: PlantData_buah_naga
+  m_EditorClassIdentifier: 
+  id: buah_naga
+  vuforiaTargetName: naga
+  namaLokal: Buah Naga
+  namaIlmiah: Hylocereus spp. (H. undatus berdaging putih; H. polyrhizus berdaging
+    merah), famili kaktus
+  ringkasan: Buah naga dibiakkan dari stek batang sepanjang sekitar 30 cm yang diambil
+    dari cabang produktif tanaman induk yang sehat. Cara ini menghasilkan bibit yang
+    seragam.
+  kebutuhanTumbuh: Stek dikeringanginkan sekitar 2 minggu sampai lukanya kering,
+    lalu ditumbuhkan akarnya sekitar 5 minggu sebelum ditanam di polybag. Media harus
+    berpori dan tidak terlalu basah karena dapat membusukkan batang.
+  faktaSDGs: 'SDG 2: stek dari tanaman induk berkualitas menghasilkan bibit seragam,
+    mendukung budidaya yang produktif bagi petani kecil.'
+  daftarSDG: 02000000
+  namaTahap:
+  - Bibit
+  - Tumbuh
+  - Dewasa
+  - Berbuah
+  detailTahap:
+  - ringkasan: Buah naga dibiakkan dari stek batang sepanjang sekitar 30 cm yang
+      diambil dari cabang produktif tanaman induk yang sehat. Cara ini menghasilkan
+      bibit yang seragam.
+    kebutuhanTumbuh: Stek dikeringanginkan sekitar 2 minggu sampai lukanya kering,
+      lalu ditumbuhkan akarnya sekitar 5 minggu sebelum ditanam di polybag. Media
+      harus berpori dan tidak terlalu basah karena dapat membusukkan batang.
+    faktaSDGs: 'SDG 2: stek dari tanaman induk berkualitas menghasilkan bibit seragam,
+      mendukung budidaya yang produktif bagi petani kecil.'
+    kuis:
+      pertanyaan: Mengapa stek buah naga sepanjang ~30 cm perlu dikeringanginkan
+        sekitar 2 minggu sebelum diakarkan?
+      pilihan:
+      - Agar luka potongan kering sehingga tidak membusuk di media
+      - Agar stek langsung berbuah di dalam polybag
+      - Agar warna batang langsung berubah menjadi merah
+      - Agar tidak memerlukan tiang panjat saat dewasa
+      indeksJawabanBenar: 0
+      penjelasanSingkat: Stek dikeringanginkan ~2 minggu sampai lukanya kering dan
+        ditanam di media berpori agar batang tidak membusuk.
+  - ringkasan: Batang bersudut tiga tumbuh memanjang ke atas mengikuti tiang panjat.
+      Tunas samping dipangkas sebelum batang mencapai puncak tiang.
+    kebutuhanTumbuh: Tanaman butuh minimal sekitar 6 jam sinar matahari terang per
+      hari, lahan yang tidak tergenang, dan tiang panjat yang kokoh (tertanam sekitar
+      50 cm, sekitar 4 batang per tiang). Tiang dipasang sejak awal agar akar tidak
+      rusak.
+    faktaSDGs: 'SDG 2: tiang panjat dan pemangkasan membuat tanaman tumbuh teratur
+      sehingga mudah dirawat dan hasilnya lebih terjamin.'
+    kuis:
+      pertanyaan: Berapa kebutuhan minimal sinar matahari terang per hari dan kedalaman
+        tanam tiang panjat buah naga?
+      pilihan:
+      - Minimal 2 jam/hari; tiang ditanam 15 cm
+      - Minimal 6 jam/hari; tiang ditanam sekitar 50 cm
+      - Minimal 10 jam/hari; tiang ditanam 10 cm
+      - Tidak membutuhkan sinar langsung maupun tiang panjat
+      indeksJawabanBenar: 1
+      penjelasanSingkat: Buah naga butuh minimal ~6 jam sinar matahari terang per
+        hari serta tiang panjat kokoh tertanam ~50 cm.
+  - ringkasan: Cabang menembus bingkai di puncak tiang lalu menjuntai ke bawah membentuk
+      tajuk seperti payung. Tanaman dewasa mulai berbunga dengan bunga besar berwarna
+      putih.
+    kebutuhanTumbuh: Penyiraman, pemupukan, pemangkasan, dan penyerbukan perlu dilakukan
+      secara tepat. Sebagai tanaman keluarga kaktus, buah naga tidak tahan media
+      yang terlalu basah.
+    faktaSDGs: 'SDG 2: pemangkasan dan penyerbukan yang tepat menjaga produksi buah
+      bergizi tetap stabil.'
+    kuis:
+      pertanyaan: Mengapa buah naga dewasa tidak tahan terhadap media tanam yang
+        terlalu basah?
+      pilihan:
+      - Karena akarnya hanya menempel di udara tanpa menyentuh tanah
+      - Karena bunga putihnya hanya mekar jika curah hujan di atas 3.000 mm
+      - Karena termasuk keluarga kaktus sehingga rentan busuk bila terlalu basah
+      - Karena warna batangnya luntur bila disiram rutin
+      indeksJawabanBenar: 2
+      penjelasanSingkat: Sebagai tanaman keluarga kaktus, buah naga tidak tahan media
+        yang terlalu basah.
+  - ringkasan: "Bunga yang berhasil diserbuki berkembang menjadi buah bersisik. Tanaman
+      umumnya mulai berbuah sekitar 12\u201315 bulan setelah tanam, dan dari stek
+      yang cukup matang bisa lebih cepat, sekitar 8 bulan."
+    kebutuhanTumbuh: 'Buah naga merah dan putih adalah jenis yang dibudidayakan secara
+      komersial. Perawatan rutin tetap dibutuhkan agar buah berkualitas: air, pupuk,
+      pangkas, dan penyerbukan.'
+    faktaSDGs: 'SDG 2: buah naga merah mengandung senyawa polifenol (termasuk flavonoid
+      dan betasianin), vitamin C, dan serat. Budidayanya membuka sumber gizi sekaligus
+      pendapatan bagi petani.'
+    kuis:
+      pertanyaan: Berapa umur mulai berbuah dari stek matang vs tanam umum, serta
+        kandungan gizi khas buah naga merah (SDG 2)?
+      pilihan:
+      - "3\u20134 tahun untuk keduanya; kaya lemak nabati"
+      - 24 bulan vs 36 bulan; kaya pati dan protein hewani
+      - 6 bulan vs 24 bulan; hanya mengandung air dan gula
+      - "Sekitar 8 bulan (stek matang) vs 12\u201315 bulan umum; kaya polifenol (flavonoid
+        & betasianin), vitamin C, dan serat"
+      indeksJawabanBenar: 3
+      penjelasanSingkat: "Buah naga berbuah ~12\u201315 bulan setelah tanam (~8 bulan
+        dari stek matang); buah merah kaya polifenol, betasianin, vitamin C, dan
+        serat."
+  prefab: {fileID: 9028731953712642252, guid: 8b4fd016e5c43224586ec2751065e950, type: 3}

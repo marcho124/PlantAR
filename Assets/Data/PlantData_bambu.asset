@@ -1,0 +1,113 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f28bc1cdc22c954383d580a3e5a84c8, type: 3}
+  m_Name: PlantData_bambu
+  m_EditorClassIdentifier: 
+  id: bambu
+  vuforiaTargetName: bambu2
+  namaLokal: Bambu
+  namaIlmiah: 'Famili Poaceae; marga umum: Gigantochloa, Bambusa, Dendrocalamus'
+  ringkasan: Bambu berkembang biak terutama secara vegetatif lewat rimpang yang menumbuhkan
+    tunas baru bernama rebung. Rebung muncul dari pangkal rumpun.
+  kebutuhanTumbuh: Bibit berupa tunas atau anakan beserta rimpangnya. Bambu dapat
+    tumbuh pada tanah latosol, regosol, dan andosol, dari dataran rendah hingga tinggi,
+    bahkan di tanah yang terdegradasi.
+  faktaSDGs: 'SDG 15: menanam bambu di lahan kritis dan tepi sungai dapat membantu
+    merehabilitasi tanah serta menjaga mata air.'
+  daftarSDG: 0d0000000f000000
+  namaTahap:
+  - Bibit
+  - Tumbuh
+  - Dewasa
+  - Panen
+  detailTahap:
+  - ringkasan: Bambu berkembang biak terutama secara vegetatif lewat rimpang yang
+      menumbuhkan tunas baru bernama rebung. Rebung muncul dari pangkal rumpun.
+    kebutuhanTumbuh: Bibit berupa tunas atau anakan beserta rimpangnya. Bambu dapat
+      tumbuh pada tanah latosol, regosol, dan andosol, dari dataran rendah hingga
+      tinggi, bahkan di tanah yang terdegradasi.
+    faktaSDGs: 'SDG 15: menanam bambu di lahan kritis dan tepi sungai dapat membantu
+      merehabilitasi tanah serta menjaga mata air.'
+    kuis:
+      pertanyaan: Apa nama tunas baru yang muncul dari rimpang di pangkal rumpun
+        bambu?
+      pilihan:
+      - Wiwilan
+      - Sulur
+      - Kormus
+      - Rebung
+      indeksJawabanBenar: 3
+      penjelasanSingkat: Bambu berkembang biak secara vegetatif lewat rimpang yang
+        menumbuhkan tunas baru bernama rebung.
+  - ringkasan: Rebung tumbuh menjadi batang muda yang masih lunak dan terbungkus
+      pelepah dari pangkal sampai ujung. Rumpun membesar karena rimpang terus menumbuhkan
+      tunas baru.
+    kebutuhanTumbuh: 'Pada musim hujan hampir semua bambu menghasilkan rebung. Perawatannya
+      sederhana: pangkas ranting dan atur kepadatan batang per rumpun agar rebung
+      punya ruang tumbuh. Pemupukan minim, cukup dari seresah daun atau pupuk kandang.'
+    faktaSDGs: 'SDG 15: akar serabut bambu mencengkeram tanah dengan kuat sehingga
+      membantu mencegah erosi dan menjaga keberadaan mata air.'
+    kuis:
+      pertanyaan: Apa peran utama akar serabut bambu pada fase tumbuh dalam menjaga
+        ekosistem daratan (SDG 15)?
+      pilihan:
+      - Mencengkeram tanah dengan kuat untuk mencegah erosi dan menjaga mata air
+      - Menghasilkan buah berbiji di batang utama
+      - Menggantikan kebutuhan cahaya matahari tanaman sekitar
+      - Mengubah lahan kering menjadi rawa gambut
+      indeksJawabanBenar: 0
+      penjelasanSingkat: Akar serabut bambu mencengkeram tanah dengan kuat sehingga
+        membantu mencegah erosi dan menjaga keberadaan mata air.
+  - ringkasan: 'Batang dewasa mengeras, dan pelepahnya mengering lalu lepas dari
+      ruas. Satu rumpun umumnya terdiri atas tiga generasi sekaligus: batang dewasa,
+      batang muda, dan tunas.'
+    kebutuhanTumbuh: Rumpun tetap sehat bila dijarangkan secara teratur. Bambu dapat
+      tumbuh di pekarangan, tepi sungai, dan tepi jurang, serta tidak menuntut banyak
+      pupuk maupun modal.
+    faktaSDGs: 'SDG 13: bambu tumbuh cepat sehingga menyerap karbon dioksida dengan
+      cepat, dan rumpunnya dapat menurunkan suhu udara di sekitarnya sehingga terasa
+      lebih sejuk.'
+    kuis:
+      pertanyaan: Bagaimana susunan generasi dalam satu rumpun bambu dewasa, dan
+        apa manfaat iklimnya (SDG 13)?
+      pilihan:
+      - Hanya terdiri atas batang tua; menaikkan suhu udara sekitar
+      - Terdiri atas tiga generasi sekaligus; menyerap CO2 cepat dan menyejukkan
+        udara sekitar
+      - Terdiri atas satu batang saja; seluruh pelepah menempel permanen
+      - Selalu mati setelah panen; memerlukan pupuk kimia dosis tinggi
+      indeksJawabanBenar: 1
+      penjelasanSingkat: Satu rumpun berisi tiga generasi (dewasa, muda, tunas),
+        menyerap CO2 cepat, dan menurunkan suhu udara sekitar.
+  - ringkasan: 'Pada tahap ini rumpun matang menghasilkan panen: batang tua untuk
+      bahan bangunan, kerajinan, dan furnitur, serta rebung yang dimakan sebagai
+      sayuran. Bambu tidak berbuah seperti tanaman buah.'
+    kebutuhanTumbuh: Panen lestari hanya menebang batang yang sudah dewasa, sedangkan
+      batang muda dan tunas dibiarkan tumbuh menjadi generasi berikutnya. Rebung
+      di daerah tropis tersedia hampir sepanjang tahun.
+    faktaSDGs: 'SDG 13 dan 15: bambu dapat menggantikan kayu dan bahan lain sehingga
+      mengurangi tekanan pada hutan. Indonesia memiliki sekitar 10% jenis bambu dunia,
+      dan nilai ekonominya (kerajinan, industri, rebung, furnitur) mendukung ekonomi
+      hijau.'
+    kuis:
+      pertanyaan: Bagaimana prinsip panen lestari pada rumpun bambu matang, serta
+        berapa perkiraan porsi jenis bambu dunia di Indonesia?
+      pilihan:
+      - Menebang seluruh rumpun sekaligus; sekitar 2% jenis dunia
+      - Hanya menebang batang muda; sekitar 5% jenis dunia
+      - Hanya menebang batang dewasa dan menyisakan batang muda serta tunas; sekitar
+        10% jenis dunia
+      - Memanen hanya saat musim kemarau; sekitar 35% jenis dunia
+      indeksJawabanBenar: 2
+      penjelasanSingkat: Panen lestari hanya menebang batang dewasa agar batang muda
+        dan tunas meneruskan regenerasi; Indonesia memiliki ~10% jenis bambu dunia.
+  prefab: {fileID: 3273655885120675995, guid: ac8a8ab4a0412e44c8bfcb70de4e5bc6, type: 3}
